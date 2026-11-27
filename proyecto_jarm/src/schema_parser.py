@@ -226,6 +226,7 @@ _RE_FK = re.compile(
     re.M)
 _RE_COMMENT = re.compile(r"^COMMENT ON (TABLE|COLUMN) (\S+) IS '((?:[^']|'')*)';", re.M | re.S)
 _RE_VIEW = re.compile(r"^CREATE (?:OR REPLACE )?VIEW (\S+) AS", re.M)
+_RE_VIEW_DDL = re.compile(r"^CREATE (?:OR REPLACE )?VIEW \S+ AS\b.*?;[ \t]*$", re.M | re.S)
 
 
 def _strip_schema(qualified: str, pg_schema: str) -> str:
@@ -359,6 +360,12 @@ def parse_pg_dump_schema(dump_path: Path, pg_schema: str, db_id: str) -> SchemaD
         "relations": _build_relations(foreign_keys),
         "ddl": "\n".join(ddl_statements),
         "ddl_origin": "pg_dump",
+        "foreign_key_groups": [
+            {"from_table": _strip_schema(qualified, pg_schema), "from_columns": from_cols,
+             "to_table": _strip_schema(ref_table, pg_schema), "to_columns": to_cols}
+            for qualified, _cname, from_cols, ref_table, to_cols in _RE_FK.findall(ddl_text)
+        ],
+        "view_ddl": _RE_VIEW_DDL.findall(ddl_text),
         "views": views,
         "n_tables": len(tables),
         "n_columns": len(columns),
@@ -372,33 +379,44 @@ def parse_pg_dump_schema(dump_path: Path, pg_schema: str, db_id: str) -> SchemaD
 # ---------------------------------------------------------------------------
 # Catálogo completo
 # ---------------------------------------------------------------------------
-def build_schema_catalog(save: bool = True, required_schema_ids: set[str] | None = None) -> dict[str, SchemaDict]:
+def build_schema_catalog(
+    save: bool = True,
+    required_schema_ids: set[str] | None = None,
+    *,
+    raw_dir: Path | None = None,
+    processed_dir: Path | None = None,
+) -> dict[str, SchemaDict]:
     """Construye ``schemas.json`` con todos los esquemas de las tres fuentes.
 
     Args:
         save: persiste el catálogo en ``data/processed/schemas.json``.
         required_schema_ids: si se indica, se registran como incidencias los
             esquemas requeridos por el dataset maestro que no se encuentren.
+        raw_dir: directorio alternativo para los metadatos de esquema.
+        processed_dir: directorio donde se guarda el catálogo.
 
     Returns:
         Diccionario ``schema_id -> esquema``.
     """
-    config.ensure_directories()
+    spider_files, bird_files, catastro_files = config.raw_file_paths(raw_dir)
+    if processed_dir is None:
+        config.ensure_directories()
+        processed_dir = config.PROCESSED_DIR
     catalog: dict[str, SchemaDict] = {}
 
-    for schema in iter_benchmark_schemas(config.SPIDER_FILES["tables"], "SPIDER"):
+    for schema in iter_benchmark_schemas(spider_files["tables"], "SPIDER"):
         catalog[schema["schema_id"]] = schema
     logger.info("Spider: %d esquemas", sum(1 for s in catalog.values() if s["source"] == "SPIDER"))
 
     for key in ("train_tables", "dev_tables"):
-        for schema in iter_benchmark_schemas(config.BIRD_FILES[key], "BIRD"):
+        for schema in iter_benchmark_schemas(bird_files[key], "BIRD"):
             if schema["schema_id"] in catalog:
                 catalog[schema["schema_id"]]["issues"].append(f"db_id repetido en {key}")
             catalog[schema["schema_id"]] = schema
     logger.info("BIRD: %d esquemas", sum(1 for s in catalog.values() if s["source"] == "BIRD"))
 
     try:
-        cat = parse_pg_dump_schema(config.CATASTRO_FILES["dump_sql"], config.CATASTRO_PG_SCHEMA,
+        cat = parse_pg_dump_schema(catastro_files["dump_sql"], config.CATASTRO_PG_SCHEMA,
                                    config.CATASTRO_DB_ID)
         catalog[cat["schema_id"]] = cat
     except FileNotFoundError as exc:
@@ -413,9 +431,11 @@ def build_schema_catalog(save: bool = True, required_schema_ids: set[str] | None
     logger.info("Catálogo: %d esquemas, %d incidencias registradas", len(catalog), n_issues)
 
     if save:
-        with config.SCHEMAS_PATH.open("w", encoding="utf-8") as fh:
+        processed_dir.mkdir(parents=True, exist_ok=True)
+        path = processed_dir / config.SCHEMAS_PATH.name
+        with path.open("w", encoding="utf-8") as fh:
             json.dump(catalog, fh, ensure_ascii=False, indent=1)
-        logger.info("Guardado %s", relative_to_project(config.SCHEMAS_PATH))
+        logger.info("Guardado %s", relative_to_project(path))
     return catalog
 
 

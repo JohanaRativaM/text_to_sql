@@ -1,0 +1,6 @@
+# Preparación de datos, evaluación SQLite y comparación local de PostgreSQL.
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==22.0.0
+sqlglot==30.29.0
+openpyxl==3.1.5

@@ -108,7 +108,7 @@ def inventory_raw_files() -> pd.DataFrame:
 # ---------------------------------------------------------------------------
 # Spider
 # ---------------------------------------------------------------------------
-def load_spider_raw(include_extra: bool = False) -> pd.DataFrame:
+def load_spider_raw(include_extra: bool = False, *, files: dict[str, Path] | None = None) -> pd.DataFrame:
     """Carga los ejemplos de Spider (train_spider + dev).
 
     Args:
@@ -116,13 +116,13 @@ def load_spider_raw(include_extra: bool = False) -> pd.DataFrame:
             ``test.json`` (solo con fines exploratorios; la propuesta define
             7.000 train / 1.034 dev).
     """
+    files = config.SPIDER_FILES if files is None else files
     parts: list[tuple[str, Path]] = [
-        ("train", config.SPIDER_FILES["train"]),
-        ("dev", config.SPIDER_FILES["dev"]),
+        ("train", files["train"]),
+        ("dev", files["dev"]),
     ]
     if include_extra:
-        parts += [("train_others", config.SPIDER_FILES["train_others"]),
-                  ("test", config.SPIDER_FILES["test"])]
+        parts += [("train_others", files["train_others"]), ("test", files["test"])]
     frames = []
     for split, path in parts:
         data = load_json(path)
@@ -144,11 +144,12 @@ def load_spider_raw(include_extra: bool = False) -> pd.DataFrame:
 # ---------------------------------------------------------------------------
 # BIRD
 # ---------------------------------------------------------------------------
-def load_bird_raw() -> pd.DataFrame:
+def load_bird_raw(*, files: dict[str, Path] | None = None) -> pd.DataFrame:
     """Carga los ejemplos de BIRD (train + dev) conservando ``evidence``."""
+    files = config.BIRD_FILES if files is None else files
     frames = []
     for split in ("train", "dev"):
-        path = config.BIRD_FILES[split]
+        path = files[split]
         data = load_json(path)
         df = pd.DataFrame(
             {
@@ -222,9 +223,9 @@ def _detect_catastro_columns(df: pd.DataFrame) -> tuple[str, str, str | None]:
     return q_col, sql_col, id_col
 
 
-def load_catastro_raw() -> pd.DataFrame:
+def load_catastro_raw(*, path: Path | None = None) -> pd.DataFrame:
     """Carga los 80 pares regla-SQL del Excel catastral adaptándose a sus columnas."""
-    path = config.CATASTRO_FILES["questions"]
+    path = config.CATASTRO_FILES["questions"] if path is None else path
     if not path.exists():
         raise FileNotFoundError(f"No se encontró el Excel catastral: {path}")
     raw = pd.read_excel(path)
@@ -263,32 +264,42 @@ def flag_duplicates(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
-def build_master_dataset(save: bool = True) -> pd.DataFrame:
+def build_master_dataset(
+    save: bool = True,
+    *,
+    raw_dir: Path | None = None,
+    processed_dir: Path | None = None,
+) -> pd.DataFrame:
     """Construye el dataset maestro homogéneo con Spider, BIRD y Catastro.
 
     Args:
         save: si es ``True`` persiste ``master_dataset.parquet``.
+        raw_dir: directorio alternativo para los archivos fuente.
+        processed_dir: directorio del maestro y de la partición persistida de BIRD.
 
     Returns:
         DataFrame con las columnas de :data:`src.config.MASTER_COLUMNS`.
     """
-    config.ensure_directories()
+    spider_files, bird_files, catastro_files = config.raw_file_paths(raw_dir)
+    if processed_dir is None:
+        config.ensure_directories()
+        processed_dir = config.PROCESSED_DIR
     frames: list[pd.DataFrame] = []
 
     # --- Spider -----------------------------------------------------------
-    spider = load_spider_raw()
+    spider = load_spider_raw(files=spider_files)
     spider["source"] = "SPIDER"
     spider["split"] = spider["source_split"].map({"train": "train", "dev": "validation"})
     spider["evidence"] = None
     spider["difficulty"] = None
-    spider["schema_reference"] = relative_to_project(config.SPIDER_FILES["tables"]) + "#" + spider["db_id"]
+    spider["schema_reference"] = relative_to_project(spider_files["tables"]) + "#" + spider["db_id"]
     frames.append(spider)
 
     # --- BIRD -------------------------------------------------------------
-    bird = load_bird_raw()
+    bird = load_bird_raw(files=bird_files)
     bird["source"] = "BIRD"
     train_dbs = bird.loc[bird.source_split == "train", "db_id"].unique()
-    split_info = get_or_create_bird_split(train_dbs)
+    split_info = get_or_create_bird_split(train_dbs, processed_dir / config.BIRD_SPLIT_PATH.name)
     test_dbs = set(split_info["test_dbs"])
 
     def _bird_split(row: pd.Series) -> str:
@@ -299,19 +310,19 @@ def build_master_dataset(save: bool = True) -> pd.DataFrame:
     bird["split"] = bird.apply(_bird_split, axis=1)
     bird["schema_reference"] = np.where(
         bird.source_split == "train",
-        relative_to_project(config.BIRD_FILES["train_tables"]) + "#" + bird["db_id"],
-        relative_to_project(config.BIRD_FILES["dev_tables"]) + "#" + bird["db_id"],
+        relative_to_project(bird_files["train_tables"]) + "#" + bird["db_id"],
+        relative_to_project(bird_files["dev_tables"]) + "#" + bird["db_id"],
     )
     frames.append(bird)
 
     # --- Catastro ---------------------------------------------------------
     try:
-        cat = load_catastro_raw()
+        cat = load_catastro_raw(path=catastro_files["questions"])
         cat["source"] = "CATASTRO"
         cat["split"] = "test_transfer"
         cat["evidence"] = None
         cat["difficulty"] = None
-        cat["schema_reference"] = (relative_to_project(config.CATASTRO_FILES["dump_sql"])
+        cat["schema_reference"] = (relative_to_project(catastro_files["dump_sql"])
                                    + "#" + config.CATASTRO_PG_SCHEMA)
         frames.append(cat)
     except FileNotFoundError as exc:
@@ -335,8 +346,9 @@ def build_master_dataset(save: bool = True) -> pd.DataFrame:
     logger.info("Distribución por fuente/split:\n%s", master.groupby(["source", "split"]).size().to_string())
 
     if save:
-        master.to_parquet(config.MASTER_DATASET_PATH, index=False)
-        logger.info("Guardado %s", relative_to_project(config.MASTER_DATASET_PATH))
+        path = processed_dir / config.MASTER_DATASET_PATH.name
+        master.to_parquet(path, index=False)
+        logger.info("Guardado %s", relative_to_project(path))
     return master
 
 

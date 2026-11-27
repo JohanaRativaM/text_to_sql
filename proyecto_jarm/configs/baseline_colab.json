@@ -1,0 +1,32 @@
+{
+  "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "context_budget": 8192,
+  "max_new_tokens": 512,
+  "batch_size": 1,
+  "do_sample": false,
+  "use_evidence": false,
+  "seed": 42,
+  "evaluation": {
+    "timeout_seconds": 15,
+    "max_rows": 100000
+  },
+  "profiles": {
+    "evaluation": [
+      {"source": "SPIDER", "split": "validation", "limit": null},
+      {"source": "BIRD", "split": "validation", "limit": null},
+      {"source": "CATASTRO", "split": "test_transfer", "limit": null, "context_budget": 28672}
+    ],
+    "smoke": [
+      {"source": "SPIDER", "split": "validation", "limit": 5},
+      {"source": "BIRD", "split": "validation", "limit": 5}
+    ],
+    "validation": [
+      {"source": "SPIDER", "split": "validation", "limit": null},
+      {"source": "BIRD", "split": "validation", "limit": null}
+    ],
+    "transfer": [
+      {"source": "CATASTRO", "split": "test_transfer", "limit": null, "context_budget": 28672}
+    ]
+  }
+}

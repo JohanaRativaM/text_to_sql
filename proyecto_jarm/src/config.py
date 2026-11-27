@@ -64,6 +64,15 @@ CATASTRO_FILES: dict[str, Path] = {
     "dump_sql": CATASTRO_RAW_DIR / "bd_catastro_test.sql",
 }
 
+
+def raw_file_paths(raw_dir: Path | None = None) -> tuple[dict[str, Path], ...]:
+    groups = (SPIDER_FILES, BIRD_FILES, CATASTRO_FILES)
+    if raw_dir is None:
+        return groups
+    return tuple({key: raw_dir / path.relative_to(RAW_DIR) for key, path in group.items()}
+                 for group in groups)
+
+
 # ---------------------------------------------------------------------------
 # Constantes metodológicas
 # ---------------------------------------------------------------------------
