@@ -3,6 +3,9 @@ raw/spider_data.zip
 raw/spider_data/database/
 raw/spider_data/test_database/
 raw/catastro_data/bd_catastro_test
+raw/bird_data/*
+
+
 data/schema_linking/*.jsonl
 data/annotations/*.parquet
 outputs/logs/
