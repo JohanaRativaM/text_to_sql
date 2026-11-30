@@ -1,0 +1,73 @@
+{
+  "source": "SPIDER",
+  "split": "validation",
+  "partition_size": 1034,
+  "selected": [
+    {
+      "example_id": "SPIDER-dev-00139",
+      "db_id": "car_1",
+      "schema_id": "SPIDER:car_1"
+    },
+    {
+      "example_id": "SPIDER-dev-00294",
+      "db_id": "employee_hire_evaluation",
+      "schema_id": "SPIDER:employee_hire_evaluation"
+    },
+    {
+      "example_id": "SPIDER-dev-00453",
+      "db_id": "wta_1",
+      "schema_id": "SPIDER:wta_1"
+    },
+    {
+      "example_id": "SPIDER-dev-00539",
+      "db_id": "student_transcripts_tracking",
+      "schema_id": "SPIDER:student_transcripts_tracking"
+    },
+    {
+      "example_id": "SPIDER-dev-00638",
+      "db_id": "tvshow",
+      "schema_id": "SPIDER:tvshow"
+    }
+  ],
+  "rows_sha256": "2f90ff3f107bca98d4afdf9b812196a1c05a550a23a32b7cf51a775d481eda62",
+  "schemas_sha256": "381195904393f64c6652d44d9c91eda521f710e164abd4b50bf792904892922c",
+  "prompt_and_inference_sha256": "b6bd222b389b8bd3ce2fa5387df0336386b9261b3d0b6c4ec797bf4027b0e459",
+  "evaluation_sha256": "d2e92b9149d24a4eb0267329cfc180a336e16445a9209f5589a95bf79bb1bd7a",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "runtime": {
+    "python": "3.12.3",
+    "packages": {
+      "torch": "2.15.0+cpu",
+      "transformers": "5.19.0",
+      "accelerate": "1.15.0",
+      "huggingface-hub": "2.4.0",
+      "tokenizers": "0.23.3",
+      "safetensors": "0.8.0",
+      "numpy": "2.5.2",
+      "pandas": "3.0.5",
+      "pyarrow": "25.0.1",
+      "sqlglot": "30.35.0",
+      "openpyxl": "3.1.5"
+    },
+    "gpu": null,
+    "vram_bytes": null,
+    "cuda": null,
+    "device": "cpu",
+    "compute_dtype": "torch.float32",
+    "quantization": null,
+    "model_context": 32768
+  },
+  "quantization": null,
+  "do_sample": false,
+  "batch_size": 1,
+  "seed": 42,
+  "context_budget": 8192,
+  "max_new_tokens": 512,
+  "use_evidence": false,
+  "evaluation": {
+    "timeout_seconds": 15.0,
+    "max_rows": 100000
+  },
+  "run_id": "271ab4916c8b9c0fb07ba0016720e3811c5c1be610f27aa3beb5591160c5a8af"
+}
