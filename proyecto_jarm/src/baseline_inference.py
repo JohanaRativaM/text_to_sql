@@ -17,7 +17,7 @@ SYSTEM_PROMPT = (
     "Return SQL only, without Markdown or explanation."
 )
 FENCE = re.compile(r"\s*```(?:sql|sqlite|postgresql|postgres)?[ \t]*\r?\n(.*?)\r?\n?[ \t]*```\s*", re.I | re.S)
-PACKAGE_NAMES = ("torch", "transformers", "accelerate", "bitsandbytes", "huggingface-hub",
+PACKAGE_NAMES = ("torch", "transformers", "accelerate", "huggingface-hub",
                  "tokenizers", "safetensors", "numpy", "pandas", "pyarrow", "sqlglot", "openpyxl")
 MANIFEST_KEYS = ("example_id", "db_id", "schema_id")
 
@@ -105,16 +105,21 @@ class QwenGenerator:
         from packaging.version import Version
         from transformers import AutoConfig, AutoTokenizer
 
-        if Version(torch.__version__) < Version("2.4") or not torch.cuda.is_available() or not torch.version.cuda:
-            raise RuntimeError("Activa una GPU NVIDIA en Colab con PyTorch CUDA >= 2.4.")
-        capability = torch.cuda.get_device_capability()
-        if capability[0] < 6:
-            raise RuntimeError("La cuantización NF4 requiere una GPU NVIDIA con capacidad CUDA >= 6.0.")
+        if Version(torch.__version__.split("+")[0]) < Version("2.4"):
+            raise RuntimeError("Se requiere PyTorch >= 2.4.")
         if settings["batch_size"] != 1 or settings["do_sample"] is not False:
             raise ValueError("El baseline usa batch_size=1 y do_sample=false.")
         self.torch = torch
-        self.dtype = (torch.bfloat16 if capability[0] >= 8 and torch.cuda.is_bf16_supported()
-                      else torch.float16)
+        self.use_cuda = torch.cuda.is_available() and torch.version.cuda is not None
+        self.device = torch.device("cuda:0" if self.use_cuda else "cpu")
+        if self.use_cuda:
+            capability = torch.cuda.get_device_capability()
+            if capability[0] < 6:
+                raise RuntimeError("La cuantización NF4 requiere capacidad CUDA >= 6.0.")
+            self.dtype = (torch.bfloat16 if capability[0] >= 8 and torch.cuda.is_bf16_supported()
+                          else torch.float16)
+        else:
+            self.dtype = torch.float32
         self.model_id = settings["model_id"]
         self.revision = settings["revision"]
         if not re.fullmatch(r"[0-9a-f]{40}", self.revision):
@@ -128,10 +133,12 @@ class QwenGenerator:
         self.runtime = {
             "python": platform.python_version(),
             "packages": {name: metadata.version(name) for name in PACKAGE_NAMES},
-            "gpu": torch.cuda.get_device_name(),
-            "vram_bytes": torch.cuda.get_device_properties(0).total_memory,
-            "cuda": torch.version.cuda,
+            "gpu": torch.cuda.get_device_name() if self.use_cuda else None,
+            "vram_bytes": torch.cuda.get_device_properties(0).total_memory if self.use_cuda else None,
+            "cuda": torch.version.cuda if self.use_cuda else None,
+            "device": str(self.device),
             "compute_dtype": str(self.dtype),
+            "quantization": "NF4" if self.use_cuda else None,
             "model_context": model_config.max_position_embeddings,
         }
 
@@ -142,17 +149,24 @@ class QwenGenerator:
         )
 
     def load(self):
-        from transformers import AutoModelForCausalLM, BitsAndBytesConfig
+        from transformers import AutoModelForCausalLM
 
         if self.model is None:
-            quantization = BitsAndBytesConfig(
-                load_in_4bit=True, bnb_4bit_quant_type="nf4",
-                bnb_4bit_use_double_quant=True, bnb_4bit_compute_dtype=self.dtype,
-            )
+            load_args = {
+                "revision": self.revision, "use_safetensors": True,
+                "dtype": self.dtype, "attn_implementation": "sdpa",
+            }
+            if self.use_cuda:
+                from transformers import BitsAndBytesConfig
+                load_args["quantization_config"] = BitsAndBytesConfig(
+                    load_in_4bit=True, bnb_4bit_quant_type="nf4",
+                    bnb_4bit_use_double_quant=True, bnb_4bit_compute_dtype=self.dtype,
+                )
+                load_args["device_map"] = {"": 0}
+            else:
+                load_args["device_map"] = {"": "cpu"}
             self.model = AutoModelForCausalLM.from_pretrained(
-                self.model_id, revision=self.revision, use_safetensors=True,
-                quantization_config=quantization, dtype=self.dtype,
-                device_map={"": 0}, attn_implementation="sdpa",
+                self.model_id, **load_args,
             ).eval()
 
     def generate(self, inputs):
@@ -189,7 +203,7 @@ def infer_partition(master, catalog, job: dict, settings: dict, generator: QwenG
         "prompt_and_inference_sha256": source_hash(Path(__file__)),
         "evaluation_sha256": source_hash(Path(__file__).with_name("baseline_evaluation.py")),
         "model_id": generator.model_id, "revision": generator.revision,
-        "runtime": generator.runtime, "quantization": "NF4 with double quantization",
+        "runtime": generator.runtime, "quantization": generator.runtime["quantization"],
         "do_sample": False, "batch_size": 1, "seed": settings["seed"],
         "context_budget": budget, "max_new_tokens": generator.max_new,
         "use_evidence": use_evidence, "evaluation": parse_eval_settings(settings["evaluation"]),

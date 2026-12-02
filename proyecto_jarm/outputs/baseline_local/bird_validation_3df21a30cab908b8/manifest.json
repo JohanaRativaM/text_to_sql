@@ -1,0 +1,73 @@
+{
+  "source": "BIRD",
+  "split": "validation",
+  "partition_size": 1534,
+  "selected": [
+    {
+      "example_id": "BIRD-dev-00076",
+      "db_id": "california_schools",
+      "schema_id": "BIRD:california_schools"
+    },
+    {
+      "example_id": "BIRD-dev-00316",
+      "db_id": "toxicology",
+      "schema_id": "BIRD:toxicology"
+    },
+    {
+      "example_id": "BIRD-dev-01089",
+      "db_id": "european_football_2",
+      "schema_id": "BIRD:european_football_2"
+    },
+    {
+      "example_id": "BIRD-dev-01356",
+      "db_id": "student_club",
+      "schema_id": "BIRD:student_club"
+    },
+    {
+      "example_id": "BIRD-dev-01364",
+      "db_id": "student_club",
+      "schema_id": "BIRD:student_club"
+    }
+  ],
+  "rows_sha256": "ac6ac75fdfabdbb6734794468cb5dd5031357c51f1c7ddb2dab5df20f09a6100",
+  "schemas_sha256": "1f74cbfc73beadbcaee087e1f780dfb31d186211af9f0d1a81c451bc8105ee60",
+  "prompt_and_inference_sha256": "b6bd222b389b8bd3ce2fa5387df0336386b9261b3d0b6c4ec797bf4027b0e459",
+  "evaluation_sha256": "d2e92b9149d24a4eb0267329cfc180a336e16445a9209f5589a95bf79bb1bd7a",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "runtime": {
+    "python": "3.12.3",
+    "packages": {
+      "torch": "2.15.0+cpu",
+      "transformers": "5.19.0",
+      "accelerate": "1.15.0",
+      "huggingface-hub": "2.4.0",
+      "tokenizers": "0.23.3",
+      "safetensors": "0.8.0",
+      "numpy": "2.5.2",
+      "pandas": "3.0.5",
+      "pyarrow": "25.0.1",
+      "sqlglot": "30.35.0",
+      "openpyxl": "3.1.5"
+    },
+    "gpu": null,
+    "vram_bytes": null,
+    "cuda": null,
+    "device": "cpu",
+    "compute_dtype": "torch.float32",
+    "quantization": null,
+    "model_context": 32768
+  },
+  "quantization": null,
+  "do_sample": false,
+  "batch_size": 1,
+  "seed": 42,
+  "context_budget": 8192,
+  "max_new_tokens": 512,
+  "use_evidence": false,
+  "evaluation": {
+    "timeout_seconds": 15.0,
+    "max_rows": 100000
+  },
+  "run_id": "3df21a30cab908b8e4873444db36153372de27d403e19ccff8493b333ee81c24"
+}
