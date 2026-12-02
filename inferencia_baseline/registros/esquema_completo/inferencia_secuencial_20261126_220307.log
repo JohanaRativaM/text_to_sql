@@ -1,0 +1,366 @@
+
+=== Iniciando qwen-coder ===
+SPIDER/validation: 1034/1034 preguntas, 20 esquemas, evidencia=False
+BIRD/validation: 1534/1534 preguntas, 11 esquemas, evidencia=False
+CATASTRO/test_transfer: 80/80 preguntas, 1 esquemas, evidencia=False
+qwen-coder | Qwen/Qwen2.5-Coder-7B-Instruct | contexto hasta 32768 tokens
+qwen-coder | SPIDER/validation | 0/1034 | contexto 32768 | resultados_inferencia/qwen-coder/spider_validation_5c65acda54825e30
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [02:19<06:59, 139.87s/it]Fetching 4 files:  50%|█████     | 2/4 [04:15<04:15, 127.57s/it]Fetching 4 files:  75%|███████▌  | 3/4 [04:22<01:27, 87.47s/it] Fetching 4 files: 100%|██████████| 4/4 [04:23<00:00, 65.98s/it]Fetching 4 files: 100%|██████████| 4/4 [04:23<00:00, 65.98s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:28<01:26, 28.73s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:57<00:57, 28.55s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [01:22<00:27, 27.00s/it]Loading checkpoint shards: 100%|██████████| 4/4 [01:28<00:00, 18.91s/it]Loading checkpoint shards: 100%|██████████| 4/4 [01:28<00:00, 22.20s/it]
+/home/eguards/miniconda3/envs/text2sql/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+qwen-coder | SPIDER/validation | 25/1034
+qwen-coder | SPIDER/validation | 50/1034
+qwen-coder | SPIDER/validation | 75/1034
+qwen-coder | SPIDER/validation | 100/1034
+qwen-coder | SPIDER/validation | 125/1034
+qwen-coder | SPIDER/validation | 150/1034
+qwen-coder | SPIDER/validation | 175/1034
+qwen-coder | SPIDER/validation | 200/1034
+qwen-coder | SPIDER/validation | 225/1034
+qwen-coder | SPIDER/validation | 250/1034
+qwen-coder | SPIDER/validation | 275/1034
+qwen-coder | SPIDER/validation | 300/1034
+qwen-coder | SPIDER/validation | 325/1034
+qwen-coder | SPIDER/validation | 350/1034
+qwen-coder | SPIDER/validation | 375/1034
+qwen-coder | SPIDER/validation | 400/1034
+qwen-coder | SPIDER/validation | 425/1034
+qwen-coder | SPIDER/validation | 450/1034
+qwen-coder | SPIDER/validation | 475/1034
+qwen-coder | SPIDER/validation | 500/1034
+qwen-coder | SPIDER/validation | 525/1034
+qwen-coder | SPIDER/validation | 550/1034
+qwen-coder | SPIDER/validation | 575/1034
+qwen-coder | SPIDER/validation | 600/1034
+qwen-coder | SPIDER/validation | 625/1034
+qwen-coder | SPIDER/validation | 650/1034
+qwen-coder | SPIDER/validation | 675/1034
+qwen-coder | SPIDER/validation | 700/1034
+qwen-coder | SPIDER/validation | 725/1034
+qwen-coder | SPIDER/validation | 750/1034
+qwen-coder | SPIDER/validation | 775/1034
+qwen-coder | SPIDER/validation | 800/1034
+qwen-coder | SPIDER/validation | 825/1034
+qwen-coder | SPIDER/validation | 850/1034
+qwen-coder | SPIDER/validation | 875/1034
+qwen-coder | SPIDER/validation | 900/1034
+qwen-coder | SPIDER/validation | 925/1034
+qwen-coder | SPIDER/validation | 950/1034
+qwen-coder | SPIDER/validation | 975/1034
+qwen-coder | SPIDER/validation | 1000/1034
+qwen-coder | SPIDER/validation | 1025/1034
+qwen-coder | SPIDER/validation | 1034/1034
+qwen-coder | BIRD/validation | 0/1534 | contexto 32768 | resultados_inferencia/qwen-coder/bird_validation_61976e8394c50034
+qwen-coder | BIRD/validation | 25/1534
+qwen-coder | BIRD/validation | 50/1534
+qwen-coder | BIRD/validation | 75/1534
+qwen-coder | BIRD/validation | 100/1534
+qwen-coder | BIRD/validation | 125/1534
+qwen-coder | BIRD/validation | 150/1534
+qwen-coder | BIRD/validation | 175/1534
+qwen-coder | BIRD/validation | 200/1534
+qwen-coder | BIRD/validation | 225/1534
+qwen-coder | BIRD/validation | 250/1534
+qwen-coder | BIRD/validation | 275/1534
+qwen-coder | BIRD/validation | 300/1534
+qwen-coder | BIRD/validation | 325/1534
+qwen-coder | BIRD/validation | 350/1534
+qwen-coder | BIRD/validation | 375/1534
+qwen-coder | BIRD/validation | 400/1534
+qwen-coder | BIRD/validation | 425/1534
+qwen-coder | BIRD/validation | 450/1534
+qwen-coder | BIRD/validation | 475/1534
+qwen-coder | BIRD/validation | 500/1534
+qwen-coder | BIRD/validation | 525/1534
+qwen-coder | BIRD/validation | 550/1534
+qwen-coder | BIRD/validation | 575/1534
+qwen-coder | BIRD/validation | 600/1534
+qwen-coder | BIRD/validation | 625/1534
+qwen-coder | BIRD/validation | 650/1534
+qwen-coder | BIRD/validation | 675/1534
+qwen-coder | BIRD/validation | 700/1534
+qwen-coder | BIRD/validation | 725/1534
+qwen-coder | BIRD/validation | 750/1534
+qwen-coder | BIRD/validation | 775/1534
+qwen-coder | BIRD/validation | 800/1534
+qwen-coder | BIRD/validation | 825/1534
+qwen-coder | BIRD/validation | 850/1534
+qwen-coder | BIRD/validation | 875/1534
+qwen-coder | BIRD/validation | 900/1534
+qwen-coder | BIRD/validation | 925/1534
+qwen-coder | BIRD/validation | 950/1534
+qwen-coder | BIRD/validation | 975/1534
+qwen-coder | BIRD/validation | 1000/1534
+qwen-coder | BIRD/validation | 1025/1534
+qwen-coder | BIRD/validation | 1050/1534
+qwen-coder | BIRD/validation | 1075/1534
+qwen-coder | BIRD/validation | 1100/1534
+qwen-coder | BIRD/validation | 1125/1534
+qwen-coder | BIRD/validation | 1150/1534
+qwen-coder | BIRD/validation | 1175/1534
+qwen-coder | BIRD/validation | 1200/1534
+qwen-coder | BIRD/validation | 1225/1534
+qwen-coder | BIRD/validation | 1250/1534
+qwen-coder | BIRD/validation | 1275/1534
+qwen-coder | BIRD/validation | 1300/1534
+qwen-coder | BIRD/validation | 1325/1534
+qwen-coder | BIRD/validation | 1350/1534
+qwen-coder | BIRD/validation | 1375/1534
+qwen-coder | BIRD/validation | 1400/1534
+qwen-coder | BIRD/validation | 1425/1534
+qwen-coder | BIRD/validation | 1450/1534
+qwen-coder | BIRD/validation | 1475/1534
+qwen-coder | BIRD/validation | 1500/1534
+qwen-coder | BIRD/validation | 1525/1534
+qwen-coder | BIRD/validation | 1534/1534
+qwen-coder | CATASTRO/test_transfer | 0/80 | contexto 32768 | resultados_inferencia/qwen-coder/catastro_test_transfer_26828668759d92f0
+qwen-coder | CATASTRO/test_transfer | 25/80
+qwen-coder | CATASTRO/test_transfer | 50/80
+qwen-coder | CATASTRO/test_transfer | 75/80
+qwen-coder | CATASTRO/test_transfer | 80/80
+Terminó qwen-coder
+
+=== Iniciando qwen-instruct ===
+SPIDER/validation: 1034/1034 preguntas, 20 esquemas, evidencia=False
+BIRD/validation: 1534/1534 preguntas, 11 esquemas, evidencia=False
+CATASTRO/test_transfer: 80/80 preguntas, 1 esquemas, evidencia=False
+qwen-instruct | Qwen/Qwen2.5-7B-Instruct | contexto hasta 32768 tokens
+qwen-instruct | SPIDER/validation | 0/1034 | contexto 32768 | resultados_inferencia/qwen-instruct/spider_validation_8f40d6ad1d156e36
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [03:03<09:10, 183.51s/it]Fetching 4 files:  50%|█████     | 2/4 [03:18<03:18, 99.48s/it] Fetching 4 files:  75%|███████▌  | 3/4 [03:47<01:15, 75.97s/it]Fetching 4 files: 100%|██████████| 4/4 [04:09<00:00, 62.34s/it]Fetching 4 files: 100%|██████████| 4/4 [04:09<00:00, 62.34s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:22<01:08, 22.71s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:45<00:44, 22.50s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [01:07<00:22, 22.36s/it]Loading checkpoint shards: 100%|██████████| 4/4 [01:26<00:00, 21.26s/it]Loading checkpoint shards: 100%|██████████| 4/4 [01:26<00:00, 21.70s/it]
+/home/eguards/miniconda3/envs/text2sql/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+qwen-instruct | SPIDER/validation | 25/1034
+qwen-instruct | SPIDER/validation | 50/1034
+qwen-instruct | SPIDER/validation | 75/1034
+qwen-instruct | SPIDER/validation | 100/1034
+qwen-instruct | SPIDER/validation | 125/1034
+qwen-instruct | SPIDER/validation | 150/1034
+qwen-instruct | SPIDER/validation | 175/1034
+qwen-instruct | SPIDER/validation | 200/1034
+qwen-instruct | SPIDER/validation | 225/1034
+qwen-instruct | SPIDER/validation | 250/1034
+qwen-instruct | SPIDER/validation | 275/1034
+qwen-instruct | SPIDER/validation | 300/1034
+qwen-instruct | SPIDER/validation | 325/1034
+qwen-instruct | SPIDER/validation | 350/1034
+qwen-instruct | SPIDER/validation | 375/1034
+qwen-instruct | SPIDER/validation | 400/1034
+qwen-instruct | SPIDER/validation | 425/1034
+qwen-instruct | SPIDER/validation | 450/1034
+qwen-instruct | SPIDER/validation | 475/1034
+qwen-instruct | SPIDER/validation | 500/1034
+qwen-instruct | SPIDER/validation | 525/1034
+qwen-instruct | SPIDER/validation | 550/1034
+qwen-instruct | SPIDER/validation | 575/1034
+qwen-instruct | SPIDER/validation | 600/1034
+qwen-instruct | SPIDER/validation | 625/1034
+qwen-instruct | SPIDER/validation | 650/1034
+qwen-instruct | SPIDER/validation | 675/1034
+qwen-instruct | SPIDER/validation | 700/1034
+qwen-instruct | SPIDER/validation | 725/1034
+qwen-instruct | SPIDER/validation | 750/1034
+qwen-instruct | SPIDER/validation | 775/1034
+qwen-instruct | SPIDER/validation | 800/1034
+qwen-instruct | SPIDER/validation | 825/1034
+qwen-instruct | SPIDER/validation | 850/1034
+qwen-instruct | SPIDER/validation | 875/1034
+qwen-instruct | SPIDER/validation | 900/1034
+qwen-instruct | SPIDER/validation | 925/1034
+qwen-instruct | SPIDER/validation | 950/1034
+qwen-instruct | SPIDER/validation | 975/1034
+qwen-instruct | SPIDER/validation | 1000/1034
+qwen-instruct | SPIDER/validation | 1025/1034
+qwen-instruct | SPIDER/validation | 1034/1034
+qwen-instruct | BIRD/validation | 0/1534 | contexto 32768 | resultados_inferencia/qwen-instruct/bird_validation_5cca5c6982a8cdac
+qwen-instruct | BIRD/validation | 25/1534
+qwen-instruct | BIRD/validation | 50/1534
+qwen-instruct | BIRD/validation | 75/1534
+qwen-instruct | BIRD/validation | 100/1534
+qwen-instruct | BIRD/validation | 125/1534
+qwen-instruct | BIRD/validation | 150/1534
+qwen-instruct | BIRD/validation | 175/1534
+qwen-instruct | BIRD/validation | 200/1534
+qwen-instruct | BIRD/validation | 225/1534
+qwen-instruct | BIRD/validation | 250/1534
+qwen-instruct | BIRD/validation | 275/1534
+qwen-instruct | BIRD/validation | 300/1534
+qwen-instruct | BIRD/validation | 325/1534
+qwen-instruct | BIRD/validation | 350/1534
+qwen-instruct | BIRD/validation | 375/1534
+qwen-instruct | BIRD/validation | 400/1534
+qwen-instruct | BIRD/validation | 425/1534
+qwen-instruct | BIRD/validation | 450/1534
+qwen-instruct | BIRD/validation | 475/1534
+qwen-instruct | BIRD/validation | 500/1534
+qwen-instruct | BIRD/validation | 525/1534
+qwen-instruct | BIRD/validation | 550/1534
+qwen-instruct | BIRD/validation | 575/1534
+qwen-instruct | BIRD/validation | 600/1534
+qwen-instruct | BIRD/validation | 625/1534
+qwen-instruct | BIRD/validation | 650/1534
+qwen-instruct | BIRD/validation | 675/1534
+qwen-instruct | BIRD/validation | 700/1534
+qwen-instruct | BIRD/validation | 725/1534
+qwen-instruct | BIRD/validation | 750/1534
+qwen-instruct | BIRD/validation | 775/1534
+qwen-instruct | BIRD/validation | 800/1534
+qwen-instruct | BIRD/validation | 825/1534
+qwen-instruct | BIRD/validation | 850/1534
+qwen-instruct | BIRD/validation | 875/1534
+qwen-instruct | BIRD/validation | 900/1534
+qwen-instruct | BIRD/validation | 925/1534
+qwen-instruct | BIRD/validation | 950/1534
+qwen-instruct | BIRD/validation | 975/1534
+qwen-instruct | BIRD/validation | 1000/1534
+qwen-instruct | BIRD/validation | 1025/1534
+qwen-instruct | BIRD/validation | 1050/1534
+qwen-instruct | BIRD/validation | 1075/1534
+qwen-instruct | BIRD/validation | 1100/1534
+qwen-instruct | BIRD/validation | 1125/1534
+qwen-instruct | BIRD/validation | 1150/1534
+qwen-instruct | BIRD/validation | 1175/1534
+qwen-instruct | BIRD/validation | 1200/1534
+qwen-instruct | BIRD/validation | 1225/1534
+qwen-instruct | BIRD/validation | 1250/1534
+qwen-instruct | BIRD/validation | 1275/1534
+qwen-instruct | BIRD/validation | 1300/1534
+qwen-instruct | BIRD/validation | 1325/1534
+qwen-instruct | BIRD/validation | 1350/1534
+qwen-instruct | BIRD/validation | 1375/1534
+qwen-instruct | BIRD/validation | 1400/1534
+qwen-instruct | BIRD/validation | 1425/1534
+qwen-instruct | BIRD/validation | 1450/1534
+qwen-instruct | BIRD/validation | 1475/1534
+qwen-instruct | BIRD/validation | 1500/1534
+qwen-instruct | BIRD/validation | 1525/1534
+qwen-instruct | BIRD/validation | 1534/1534
+qwen-instruct | CATASTRO/test_transfer | 0/80 | contexto 32768 | resultados_inferencia/qwen-instruct/catastro_test_transfer_4e66b71fb956422c
+qwen-instruct | CATASTRO/test_transfer | 25/80
+qwen-instruct | CATASTRO/test_transfer | 50/80
+qwen-instruct | CATASTRO/test_transfer | 75/80
+qwen-instruct | CATASTRO/test_transfer | 80/80
+Terminó qwen-instruct
+
+=== Iniciando aya-expanse ===
+SPIDER/validation: 1034/1034 preguntas, 20 esquemas, evidencia=False
+BIRD/validation: 1534/1534 preguntas, 11 esquemas, evidencia=False
+CATASTRO/test_transfer: 80/80 preguntas, 1 esquemas, evidencia=False
+aya-expanse | CohereLabs/aya-expanse-8b | contexto hasta 8192 tokens
+aya-expanse | SPIDER/validation | 0/1034 | contexto 8192 | resultados_inferencia/aya-expanse/spider_validation_951f4c3bb3384c44
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [02:24<07:12, 144.28s/it]Fetching 4 files:  50%|█████     | 2/4 [04:22<04:22, 131.08s/it]Fetching 4 files:  75%|███████▌  | 3/4 [04:55<01:38, 98.64s/it] Fetching 4 files: 100%|██████████| 4/4 [05:10<00:00, 77.56s/it]Fetching 4 files: 100%|██████████| 4/4 [05:10<00:00, 77.56s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:19<00:59, 19.71s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:43<00:44, 22.26s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [01:07<00:23, 23.02s/it]Loading checkpoint shards: 100%|██████████| 4/4 [01:11<00:00, 15.32s/it]Loading checkpoint shards: 100%|██████████| 4/4 [01:11<00:00, 17.80s/it]
+/home/eguards/miniconda3/envs/text2sql/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+aya-expanse | SPIDER/validation | 25/1034
+aya-expanse | SPIDER/validation | 50/1034
+aya-expanse | SPIDER/validation | 75/1034
+aya-expanse | SPIDER/validation | 100/1034
+aya-expanse | SPIDER/validation | 125/1034
+aya-expanse | SPIDER/validation | 150/1034
+aya-expanse | SPIDER/validation | 175/1034
+aya-expanse | SPIDER/validation | 200/1034
+aya-expanse | SPIDER/validation | 225/1034
+aya-expanse | SPIDER/validation | 250/1034
+aya-expanse | SPIDER/validation | 275/1034
+aya-expanse | SPIDER/validation | 300/1034
+aya-expanse | SPIDER/validation | 325/1034
+aya-expanse | SPIDER/validation | 350/1034
+aya-expanse | SPIDER/validation | 375/1034
+aya-expanse | SPIDER/validation | 400/1034
+aya-expanse | SPIDER/validation | 425/1034
+aya-expanse | SPIDER/validation | 450/1034
+aya-expanse | SPIDER/validation | 475/1034
+aya-expanse | SPIDER/validation | 500/1034
+aya-expanse | SPIDER/validation | 525/1034
+aya-expanse | SPIDER/validation | 550/1034
+aya-expanse | SPIDER/validation | 575/1034
+aya-expanse | SPIDER/validation | 600/1034
+aya-expanse | SPIDER/validation | 625/1034
+aya-expanse | SPIDER/validation | 650/1034
+aya-expanse | SPIDER/validation | 675/1034
+aya-expanse | SPIDER/validation | 700/1034
+aya-expanse | SPIDER/validation | 725/1034
+aya-expanse | SPIDER/validation | 750/1034
+aya-expanse | SPIDER/validation | 775/1034
+aya-expanse | SPIDER/validation | 800/1034
+aya-expanse | SPIDER/validation | 825/1034
+aya-expanse | SPIDER/validation | 850/1034
+aya-expanse | SPIDER/validation | 875/1034
+aya-expanse | SPIDER/validation | 900/1034
+aya-expanse | SPIDER/validation | 925/1034
+aya-expanse | SPIDER/validation | 950/1034
+aya-expanse | SPIDER/validation | 975/1034
+aya-expanse | SPIDER/validation | 1000/1034
+aya-expanse | SPIDER/validation | 1025/1034
+aya-expanse | SPIDER/validation | 1034/1034
+aya-expanse | BIRD/validation | 0/1534 | contexto 8192 | resultados_inferencia/aya-expanse/bird_validation_38af30f4c8ed143f
+aya-expanse | BIRD/validation | 25/1534
+aya-expanse | BIRD/validation | 50/1534
+aya-expanse | BIRD/validation | 75/1534
+aya-expanse | BIRD/validation | 100/1534
+aya-expanse | BIRD/validation | 125/1534
+aya-expanse | BIRD/validation | 150/1534
+aya-expanse | BIRD/validation | 175/1534
+aya-expanse | BIRD/validation | 200/1534
+aya-expanse | BIRD/validation | 225/1534
+aya-expanse | BIRD/validation | 250/1534
+aya-expanse | BIRD/validation | 275/1534
+aya-expanse | BIRD/validation | 300/1534
+aya-expanse | BIRD/validation | 325/1534
+aya-expanse | BIRD/validation | 350/1534
+aya-expanse | BIRD/validation | 375/1534
+aya-expanse | BIRD/validation | 400/1534
+aya-expanse | BIRD/validation | 425/1534
+aya-expanse | BIRD/validation | 450/1534
+aya-expanse | BIRD/validation | 475/1534
+aya-expanse | BIRD/validation | 500/1534
+aya-expanse | BIRD/validation | 525/1534
+aya-expanse | BIRD/validation | 550/1534
+aya-expanse | BIRD/validation | 575/1534
+aya-expanse | BIRD/validation | 600/1534
+aya-expanse | BIRD/validation | 625/1534
+aya-expanse | BIRD/validation | 650/1534
+aya-expanse | BIRD/validation | 675/1534
+aya-expanse | BIRD/validation | 700/1534
+aya-expanse | BIRD/validation | 725/1534
+aya-expanse | BIRD/validation | 750/1534
+aya-expanse | BIRD/validation | 775/1534
+aya-expanse | BIRD/validation | 800/1534
+aya-expanse | BIRD/validation | 825/1534
+aya-expanse | BIRD/validation | 850/1534
+aya-expanse | BIRD/validation | 875/1534
+aya-expanse | BIRD/validation | 900/1534
+aya-expanse | BIRD/validation | 925/1534
+aya-expanse | BIRD/validation | 950/1534
+aya-expanse | BIRD/validation | 975/1534
+aya-expanse | BIRD/validation | 1000/1534
+aya-expanse | BIRD/validation | 1025/1534
+aya-expanse | BIRD/validation | 1050/1534
+aya-expanse | BIRD/validation | 1075/1534
+aya-expanse | BIRD/validation | 1100/1534
+aya-expanse | BIRD/validation | 1125/1534
+aya-expanse | BIRD/validation | 1150/1534
+aya-expanse | BIRD/validation | 1175/1534
+aya-expanse | BIRD/validation | 1200/1534
+aya-expanse | BIRD/validation | 1225/1534
+aya-expanse | BIRD/validation | 1250/1534
+aya-expanse | BIRD/validation | 1275/1534
+aya-expanse | BIRD/validation | 1300/1534
+aya-expanse | BIRD/validation | 1325/1534
+aya-expanse | BIRD/validation | 1350/1534
+aya-expanse | BIRD/validation | 1375/1534
+aya-expanse | BIRD/validation | 1400/1534
+aya-expanse | BIRD/validation | 1425/1534
+aya-expanse | BIRD/validation | 1450/1534
+aya-expanse | BIRD/validation | 1475/1534
+aya-expanse | BIRD/validation | 1500/1534
+aya-expanse | BIRD/validation | 1525/1534
+aya-expanse | BIRD/validation | 1534/1534
+aya-expanse | CATASTRO/test_transfer | 0/80 | contexto 8192 | resultados_inferencia/aya-expanse/catastro_test_transfer_7462db2b6129d940
+aya-expanse | CATASTRO/test_transfer | 25/80
+aya-expanse | CATASTRO/test_transfer | 50/80
+aya-expanse | CATASTRO/test_transfer | 75/80
+aya-expanse | CATASTRO/test_transfer | 80/80
+Terminó aya-expanse

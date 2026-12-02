@@ -1,0 +1,444 @@
+{
+  "model_alias": "qwen-coder",
+  "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "source": "CATASTRO",
+  "split": "test_transfer",
+  "partition_size": 80,
+  "selected": [
+    {
+      "example_id": "CATASTRO-catastro-00000",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00001",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00002",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00003",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00004",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00005",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00006",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00007",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00008",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00009",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00010",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00011",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00012",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00013",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00014",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00015",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00016",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00017",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00018",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00019",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00020",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00021",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00022",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00023",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00024",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00025",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00026",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00027",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00028",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00029",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00030",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00031",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00032",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00033",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00034",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00035",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00036",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00037",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00038",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00039",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00040",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00041",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00042",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00043",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00044",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00045",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00046",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00047",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00048",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00049",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00050",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00051",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00052",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00053",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00054",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00055",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00056",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00057",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00058",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00059",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00060",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00061",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00062",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00063",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00064",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00065",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00066",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00067",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00068",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00069",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00070",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00071",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00072",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00073",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00074",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00075",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00076",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00077",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00078",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    },
+    {
+      "example_id": "CATASTRO-catastro-00079",
+      "db_id": "catastro_unidad_intervencion_18",
+      "schema_id": "CATASTRO:catastro_unidad_intervencion_18"
+    }
+  ],
+  "rows_sha256": "05a18281b078fb2e1321e117e937eb627325b0d762e9915d21c3099acce55522",
+  "schemas_sha256": "e76121486743349ad3fc8dd30c6a3fadbe467ea3c0d8d0fbd3300a6c5d0b3f31",
+  "script_sha256": "e96b829e5919651eb7cc6bef4270c6884970d73718e5d73716fedfe63c1eafe5",
+  "prompt_sha256": "b5b299c89fbf5d7e025eeb5ad64e45b703af1db003e49b2754444e034b3cb0d1",
+  "runtime": {
+    "architecture": "aarch64",
+    "python": "3.11.18",
+    "torch": "2.15.0+cu132",
+    "torch_cuda": "13.2",
+    "gpu": "NVIDIA GB10",
+    "compute_capability": "12.1",
+    "device_total_memory_bytes": 130593898496,
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "packages": {
+      "transformers": "4.57.6",
+      "accelerate": "1.12.0",
+      "huggingface-hub": "0.36.0",
+      "tokenizers": "0.22.2",
+      "safetensors": "0.7.0",
+      "pandas": "2.3.3",
+      "numpy": "2.2.6",
+      "pyarrow": "22.0.0",
+      "sqlglot": "30.29.0"
+    }
+  },
+  "chat_date": "26 Nov 2026",
+  "use_evidence": false,
+  "context_limit": 32768,
+  "max_new_tokens": 512,
+  "batch_size": 1,
+  "do_sample": false,
+  "seed": 42,
+  "run_id": "26828668759d92f02c98e75142a5a258a12c3c48c92ebde969cd8c913b6675d5"
+}
