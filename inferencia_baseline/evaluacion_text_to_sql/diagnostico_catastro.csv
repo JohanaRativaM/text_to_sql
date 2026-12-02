@@ -1,0 +1,161 @@
+modelo,example_id,validacion_local,estado_servidor,sqlstate,diagnostico,filas
+qwen-coder,CATASTRO-catastro-00000,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00001,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00002,ok,ejecutada,,,1602
+qwen-coder,CATASTRO-catastro-00003,ok,ejecutada,,,1
+qwen-coder,CATASTRO-catastro-00004,ok,ejecutada,,,1
+qwen-coder,CATASTRO-catastro-00005,ok,rechazada_por_postgresql,42703,column e.t_id_predio does not exist,
+qwen-coder,CATASTRO-catastro-00006,ok,ejecutada,,,3
+qwen-coder,CATASTRO-catastro-00007,ok,ejecutada,,,1
+qwen-coder,CATASTRO-catastro-00008,ok,ejecutada,,,1602
+qwen-coder,CATASTRO-catastro-00009,ok,ejecutada,,,1
+qwen-coder,CATASTRO-catastro-00010,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00011,ok,ejecutada,,,4
+qwen-coder,CATASTRO-catastro-00012,ok,ejecutada,,,11
+qwen-coder,CATASTRO-catastro-00013,ok,ejecutada,,,1602
+qwen-coder,CATASTRO-catastro-00014,ok,ejecutada,,,5
+qwen-coder,CATASTRO-catastro-00015,ok,ejecutada,,,10
+qwen-coder,CATASTRO-catastro-00016,ok,ejecutada,,,26
+qwen-coder,CATASTRO-catastro-00017,ok,ejecutada,,,26
+qwen-coder,CATASTRO-catastro-00018,ok,rechazada_por_postgresql,22P02,Valor incompatible con el tipo de dato solicitado.,
+qwen-coder,CATASTRO-catastro-00019,ok,rechazada_por_postgresql,42703,column cu.lc_predio does not exist,
+qwen-coder,CATASTRO-catastro-00020,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00021,ok,ejecutada,,,81
+qwen-coder,CATASTRO-catastro-00022,sql_error,rechazada_por_postgresql,42601,"syntax error at or near ""```""",
+qwen-coder,CATASTRO-catastro-00023,ok,rechazada_por_postgresql,42883,operator does not exist: character varying = bigint,
+qwen-coder,CATASTRO-catastro-00024,ok,ejecutada,,,9
+qwen-coder,CATASTRO-catastro-00025,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervencion_18.gc_predio"" does not exist",
+qwen-coder,CATASTRO-catastro-00026,ok,ejecutada,,,6
+qwen-coder,CATASTRO-catastro-00027,ok,rechazada_por_postgresql,42703,column ed.principal does not exist,
+qwen-coder,CATASTRO-catastro-00028,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00029,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00030,ok,ejecutada,,,1601
+qwen-coder,CATASTRO-catastro-00031,ok,ejecutada,,,2
+qwen-coder,CATASTRO-catastro-00032,ok,ejecutada,,,2
+qwen-coder,CATASTRO-catastro-00033,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00034,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00035,ok,ejecutada,,,11
+qwen-coder,CATASTRO-catastro-00036,ok,ejecutada,,,68
+qwen-coder,CATASTRO-catastro-00037,ok,ejecutada,,,1523
+qwen-coder,CATASTRO-catastro-00038,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00039,ok,ejecutada,,,5
+qwen-coder,CATASTRO-catastro-00040,ok,rechazada_por_postgresql,42883,operator does not exist: character varying = bigint,
+qwen-coder,CATASTRO-catastro-00041,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00042,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00043,ok,ejecutada,,,1595
+qwen-coder,CATASTRO-catastro-00044,ok,rechazada_por_postgresql,42703,column d.snr_fuente_derecho does not exist,
+qwen-coder,CATASTRO-catastro-00045,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00046,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00047,ok,rechazada_por_postgresql,42703,column d.fuente_administrativa does not exist,
+qwen-coder,CATASTRO-catastro-00048,ok,ejecutada,,,10
+qwen-coder,CATASTRO-catastro-00049,ok,ejecutada,,,1393
+qwen-coder,CATASTRO-catastro-00050,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00051,ok,rechazada_por_postgresql,42703,"column ""tipo_documento"" does not exist",
+qwen-coder,CATASTRO-catastro-00052,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00053,ok,ejecutada,,,3
+qwen-coder,CATASTRO-catastro-00054,ok,rechazada_por_postgresql,42883,operator does not exist: character varying = bigint,
+qwen-coder,CATASTRO-catastro-00055,ok,rechazada_por_postgresql,42883,operator does not exist: bigint = character varying,
+qwen-coder,CATASTRO-catastro-00056,ok,ejecutada,,,8
+qwen-coder,CATASTRO-catastro-00057,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00058,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00059,relation_out_of_scope,rechazada_por_postgresql,42703,column u.total_habitaciones does not exist,
+qwen-coder,CATASTRO-catastro-00060,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00061,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00062,sql_error,rechazada_por_postgresql,42601,"syntax error at or near ""```""",
+qwen-coder,CATASTRO-catastro-00063,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00064,ok,ejecutada,,,10
+qwen-coder,CATASTRO-catastro-00065,ok,ejecutada,,,18
+qwen-coder,CATASTRO-catastro-00066,ok,rechazada_por_postgresql,42703,column uc.tipo_construccion does not exist,
+qwen-coder,CATASTRO-catastro-00067,ok,rechazada_por_postgresql,42703,column u.anio_construccion does not exist,
+qwen-coder,CATASTRO-catastro-00068,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00069,ok,rechazada_por_postgresql,42883,operator does not exist: character varying = bigint,
+qwen-coder,CATASTRO-catastro-00070,ok,rechazada_por_postgresql,42703,column uc.tipo_construccion does not exist,
+qwen-coder,CATASTRO-catastro-00071,ok,rechazada_por_postgresql,42883,operator does not exist: character varying = bigint,
+qwen-coder,CATASTRO-catastro-00072,ok,rechazada_por_postgresql,42883,operator does not exist: character varying = bigint,
+qwen-coder,CATASTRO-catastro-00073,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00074,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00075,ok,ejecutada,,,1302
+qwen-coder,CATASTRO-catastro-00076,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00077,ok,rechazada_por_postgresql,42703,column g.id_agrupacioninteresados does not exist,
+qwen-coder,CATASTRO-catastro-00078,ok,ejecutada,,,0
+qwen-coder,CATASTRO-catastro-00079,ok,rechazada_por_postgresql,22P02,Valor incompatible con el tipo de dato solicitado.,
+qwen-instruct,CATASTRO-catastro-00000,ok,ejecutada,,,1
+qwen-instruct,CATASTRO-catastro-00001,ok,ejecutada,,,0
+qwen-instruct,CATASTRO-catastro-00002,ok,ejecutada,,,3
+qwen-instruct,CATASTRO-catastro-00003,ok,ejecutada,,,1
+qwen-instruct,CATASTRO-catastro-00004,ok,ejecutada,,,0
+qwen-instruct,CATASTRO-catastro-00005,ok,rechazada_por_postgresql,42703,"column ""numero_predial_nuevo_en_fmi"" does not exist",
+qwen-instruct,CATASTRO-catastro-00006,ok,rechazada_por_postgresql,42883,"function regexp_like(bigint, unknown, unknown) does not exist",
+qwen-instruct,CATASTRO-catastro-00007,ok,ejecutada,,,1
+qwen-instruct,CATASTRO-catastro-00008,ok,ejecutada,,,3
+qwen-instruct,CATASTRO-catastro-00009,ok,ejecutada,,,0
+qwen-instruct,CATASTRO-catastro-00010,ok,rechazada_por_postgresql,42703,column t1.numero_predial does not exist,
+qwen-instruct,CATASTRO-catastro-00011,ok,ejecutada,,,0
+qwen-instruct,CATASTRO-catastro-00012,ok,rechazada_por_postgresql,42703,"column ""t_id_predio"" does not exist",
+qwen-instruct,CATASTRO-catastro-00013,sql_error,rechazada_por_postgresql,42601,"unterminated quoted string at or near ""'1""",
+qwen-instruct,CATASTRO-catastro-00014,ok,ejecutada,,,0
+qwen-instruct,CATASTRO-catastro-00015,ok,ejecutada,,,0
+qwen-instruct,CATASTRO-catastro-00016,ok,ejecutada,,,26
+qwen-instruct,CATASTRO-catastro-00017,ok,rechazada_por_postgresql,42883,operator does not exist: character varying < integer,
+qwen-instruct,CATASTRO-catastro-00018,ok,rechazada_por_postgresql,42703,column uc.gc_predio does not exist,
+qwen-instruct,CATASTRO-catastro-00019,ok,rechazada_por_postgresql,42703,column u.gc_predio does not exist,
+qwen-instruct,CATASTRO-catastro-00020,ok,rechazada_por_postgresql,42703,column lp.area_registral_m2 does not exist,
+qwen-instruct,CATASTRO-catastro-00021,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervention_18.lc_datosadicionaleslevantamientocatastral"" does not exist",
+qwen-instruct,CATASTRO-catastro-00022,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervention_18.lc_unidadconstruccion"" does not exist",
+qwen-instruct,CATASTRO-catastro-00023,sql_error,rechazada_por_postgresql,42601,syntax error at end of input,
+qwen-instruct,CATASTRO-catastro-00024,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervention_18.lc_predio_copropiedad"" does not exist",
+qwen-instruct,CATASTRO-catastro-00025,ok,rechazada_por_postgresql,42703,column cocop.coeficiente_copropiedad does not exist,
+qwen-instruct,CATASTRO-catastro-00026,ok,ejecutada,,,11
+qwen-instruct,CATASTRO-catastro-00027,ok,rechazada_por_postgresql,42703,column lp.geometria does not exist,
+qwen-instruct,CATASTRO-catastro-00028,ok,ejecutada,,,0
+qwen-instruct,CATASTRO-catastro-00029,ok,ejecutada,,,1
+qwen-instruct,CATASTRO-catastro-00030,ok,rechazada_por_postgresql,42703,"column ""t_id_predio_formal"" does not exist",
+qwen-instruct,CATASTRO-catastro-00031,ok,ejecutada,,,2
+qwen-instruct,CATASTRO-catastro-00032,ok,ejecutada,,,2
+qwen-instruct,CATASTRO-catastro-00033,ok,ejecutada,,,7
+qwen-instruct,CATASTRO-catastro-00034,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervention_18.lc_derecho"" does not exist",
+qwen-instruct,CATASTRO-catastro-00035,ok,ejecutada,,,11
+qwen-instruct,CATASTRO-catastro-00036,ok,ejecutada,,,0
+qwen-instruct,CATASTRO-catastro-00037,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervention_18.lc_derecho"" does not exist",
+qwen-instruct,CATASTRO-catastro-00038,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervention_18.lc_derecho"" does not exist",
+qwen-instruct,CATASTRO-catastro-00039,ok,rechazada_por_postgresql,42883,operator does not exist: character varying = bigint,
+qwen-instruct,CATASTRO-catastro-00040,ok,rechazada_por_postgresql,42883,operator does not exist: character varying = bigint,
+qwen-instruct,CATASTRO-catastro-00041,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervention_18.lc_interesado"" does not exist",
+qwen-instruct,CATASTRO-catastro-00042,ok,rechazada_por_postgresql,42P01,"missing FROM-clause entry for table ""lp""",
+qwen-instruct,CATASTRO-catastro-00043,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervention_18.lc_predio"" does not exist",
+qwen-instruct,CATASTRO-catastro-00044,ok,rechazada_por_postgresql,42703,column f.fuente_administrativa does not exist,
+qwen-instruct,CATASTRO-catastro-00045,ok,rechazada_por_postgresql,42703,column le.unidad does not exist,
+qwen-instruct,CATASTRO-catastro-00046,ok,rechazada_por_postgresql,42703,column fa.unidad does not exist,
+qwen-instruct,CATASTRO-catastro-00047,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervention_18.lc_fuenteespacial"" does not exist",
+qwen-instruct,CATASTRO-catastro-00048,ok,rechazada_por_postgresql,42883,operator does not exist: character varying = bigint,
+qwen-instruct,CATASTRO-catastro-00049,ok,rechazada_por_postgresql,42883,operator does not exist: character varying = bigint,
+qwen-instruct,CATASTRO-catastro-00050,ok,ejecutada,,,2
+qwen-instruct,CATASTRO-catastro-00051,ok,ejecutada,,,2
+qwen-instruct,CATASTRO-catastro-00052,ok,rechazada_por_postgresql,42703,"column ""interesado_local_id"" does not exist",
+qwen-instruct,CATASTRO-catastro-00053,ok,ejecutada,,,3
+qwen-instruct,CATASTRO-catastro-00054,ok,rechazada_por_postgresql,42883,operator does not exist: character varying = bigint,
+qwen-instruct,CATASTRO-catastro-00055,ok,rechazada_por_postgresql,42883,operator does not exist: character varying = bigint,
+qwen-instruct,CATASTRO-catastro-00056,ok,ejecutada,,,8
+qwen-instruct,CATASTRO-catastro-00057,ok,rechazada_por_postgresql,42703,column f.ili_tid does not exist,
+qwen-instruct,CATASTRO-catastro-00058,ok,ejecutada,,,0
+qwen-instruct,CATASTRO-catastro-00059,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervention_18.lc_caracteristicasunidadconstruccion"" does not exist",
+qwen-instruct,CATASTRO-catastro-00060,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervention_18.gc_caracteristicasunidadconstruccion"" does not exist",
+qwen-instruct,CATASTRO-catastro-00061,ok,rechazada_por_postgresql,42703,column lu.gc_predio does not exist,
+qwen-instruct,CATASTRO-catastro-00062,ok,rechazada_por_postgresql,42703,column lu2.diseno_original does not exist,
+qwen-instruct,CATASTRO-catastro-00063,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervencion_18.gc_caracteristicasunidadconstruccion"" does not exist",
+qwen-instruct,CATASTRO-catastro-00064,ok,ejecutada,,,10
+qwen-instruct,CATASTRO-catastro-00065,ok,rechazada_por_postgresql,42703,column t1.anio_construccion does not exist,
+qwen-instruct,CATASTRO-catastro-00066,relation_out_of_scope,rechazada_por_postgresql,42P01,"relation ""unidad_intervencion_18.gc_caracteristicasunidadconstruccion"" does not exist",
+qwen-instruct,CATASTRO-catastro-00067,ok,rechazada_por_postgresql,42703,column lu.gc_predio does not exist,
+qwen-instruct,CATASTRO-catastro-00068,ok,rechazada_por_postgresql,42703,column uct.tipo_dominio does not exist,
+qwen-instruct,CATASTRO-catastro-00069,ok,rechazada_por_postgresql,42703,column uct.uso does not exist,
+qwen-instruct,CATASTRO-catastro-00070,ok,ejecutada,,,0
+qwen-instruct,CATASTRO-catastro-00071,ok,rechazada_por_postgresql,42883,operator does not exist: text = bigint,
+qwen-instruct,CATASTRO-catastro-00072,ok,rechazada_por_postgresql,42703,column cc.gc_predio does not exist,
+qwen-instruct,CATASTRO-catastro-00073,ok,rechazada_por_postgresql,42703,"column ""clase_suelo"" does not exist",
+qwen-instruct,CATASTRO-catastro-00074,ok,rechazada_por_postgresql,42703,column p.clase_suelo does not exist,
+qwen-instruct,CATASTRO-catastro-00075,ok,ejecutada,,,1602
+qwen-instruct,CATASTRO-catastro-00076,ok,rechazada_por_postgresql,42883,operator does not exist: character varying = bigint,
+qwen-instruct,CATASTRO-catastro-00077,ok,rechazada_por_postgresql,42601,"syntax error at or near ""ALL""",
+qwen-instruct,CATASTRO-catastro-00078,ok,rechazada_por_postgresql,22P02,Valor incompatible con el tipo de dato solicitado.,
+qwen-instruct,CATASTRO-catastro-00079,ok,rechazada_por_postgresql,42703,column le.lc_predio does not exist,
