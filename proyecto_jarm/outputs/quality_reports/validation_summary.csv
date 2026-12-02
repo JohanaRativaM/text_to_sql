@@ -113,9 +113,3 @@ particiones,tamano_esperado_train,BIRD,0,ok,"esperado=7996, encontrado=7996"
 particiones,tamano_esperado_validation,BIRD,0,ok,"esperado=1534, encontrado=1534"
 particiones,tamano_esperado_test,BIRD,0,ok,"esperado=1432, encontrado=1432"
 particiones,tamano_esperado_test_transfer,CATASTRO,0,ok,"esperado=80, encontrado=80"
-particiones,catastro_en_relevance_train,SCHEMA_LINKING,0,ok,total_lineas=1002292
-particiones,catastro_en_relevance_validation,SCHEMA_LINKING,0,ok,total_lineas=157061
-particiones,catastro_en_relevance_test,SCHEMA_LINKING,0,ok,total_lineas=81999
-particiones,catastro_en_roles_train,SCHEMA_LINKING,0,ok,total_lineas=81949
-particiones,catastro_en_roles_validation,SCHEMA_LINKING,0,ok,total_lineas=14282
-particiones,catastro_en_roles_test,SCHEMA_LINKING,0,ok,total_lineas=9416

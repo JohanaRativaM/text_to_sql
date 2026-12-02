@@ -1,0 +1,56 @@
+{
+  "run_id": "3df21a30cab908b8e4873444db36153372de27d403e19ccff8493b333ee81c24",
+  "source": "BIRD",
+  "split": "validation",
+  "use_evidence": false,
+  "comparison": "positional_columns_ordered_if_gold_orders_else_multiset_v1",
+  "backend": {
+    "dialect": "sqlite",
+    "limits": {
+      "timeout_seconds": 15.0,
+      "max_rows": 100000
+    },
+    "sqlglot": "30.35.0",
+    "sqlite_version": "3.45.1"
+  },
+  "partition_size": 1534,
+  "selected": 5,
+  "excluded_context_length": 0,
+  "context_admitted": 5,
+  "context_coverage": 1.0,
+  "context_coverage_complete": true,
+  "pending_inference": 0,
+  "pending_database": 5,
+  "pending_gold": 0,
+  "pending_evaluation": 5,
+  "partial_selection": true,
+  "partial_evaluation": true,
+  "partial_run": true,
+  "effectively_evaluable": 0,
+  "executable": 0,
+  "equivalent": 0,
+  "execution_accuracy": null,
+  "status_counts": {
+    "pending_database": 5
+  },
+  "error_counts": {
+    "missing_database": 5
+  },
+  "timing": {
+    "generation_seconds": {
+      "count": 5,
+      "total": 86.71321105200332,
+      "mean": 17.342642210400662
+    },
+    "gold_seconds": {
+      "count": 0,
+      "total": 0,
+      "mean": null
+    },
+    "prediction_seconds": {
+      "count": 0,
+      "total": 0,
+      "mean": null
+    }
+  }
+}
